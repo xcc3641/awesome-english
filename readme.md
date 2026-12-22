@@ -302,6 +302,7 @@ Regular practice and assessment help track your progress and identify areas for 
 - [English Test Store](http://englishteststore.net/) - Comprehensive collection of English proficiency tests.
 - [Duolingo](https://www.duolingo.com) - Gamified language learning platform with daily exercises and progress tracking.
 - [LingoRank](http://lingorank.com) - Improve listening comprehension through TED talks with interactive exercises.
+- [Common English Mistakes Quiz](https://englishflowofficial.github.io/quizzes/common-english-mistakes-quiz.html) - Free 10-question quiz on the mistakes English learners make most, with instant explanations.
 
 ### Test Preparation Resources 📚
 #### General English Tests
